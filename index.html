@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <title>Happy Anniversary Maa Papa</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', sans-serif;
+            height: 100vh;
+            overflow: hidden;
+            background: linear-gradient(45deg, #ff9a9e, #fad0c4);
+            animation: bgChange 10s infinite alternate;
+        }
+
+        @keyframes bgChange {
+            0% { background: linear-gradient(45deg, #ff9a9e, #fad0c4); }
+            50% { background: linear-gradient(45deg, #a18cd1, #fbc2eb); }
+            100% { background: linear-gradient(45deg, #fbc2eb, #a6c1ee); }
+        }
+
+        .container {
+            text-align: center;
+            color: #fff;
+            padding: 40px;
+            animation: fadeIn 3s ease;
+        }
+
+        h1 {
+            font-size: 3rem;
+            animation: zoomIn 2s ease;
+        }
+
+        p {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            max-width: 900px;
+            margin: auto;
+            background: rgba(0,0,0,0.3);
+            padding: 25px;
+            border-radius: 15px;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes zoomIn {
+            from { transform: scale(0); }
+            to { transform: scale(1); }
+        }
+
+        .heart {
+            position: absolute;
+            color: red;
+            font-size: 20px;
+            animation: float 6s linear infinite;
+        }
+
+        @keyframes float {
+            0% {
+                bottom: 0;
+                opacity: 1;
+                transform: translateX(0);
+            }
+            100% {
+                bottom: 100%;
+                opacity: 0;
+                transform: translateX(50px);
+            }
+        }
+
+        footer {
+            margin-top: 30px;
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>💐 शादी की सालगिरह मुबारक हो माँ–पापा 💐</h1>
+
+    <p>
+        प्यारे माँ और पापा,<br><br>
+        आप दोनों का रिश्ता खूबसूरत है।  
+        आपने हर परिस्थिति में एक-दूसरे का साथ निभाया और हमें सिखाया कि  
+        सच्चा साथ क्या होता है।<br><br>
+
+        आपकी मुस्कान हमारी ताक़त है,  
+        आपका आशीर्वाद हमारी सबसे बड़ी दौलत।  
+        आप दोनों ने हमें जीवन जीने का सही तरीका सिखाया।<br><br>
+
+        ईश्वर से यही कामना है कि  
+        आपका साथ यूँ ही हमेशा बना रहे,  
+        आपका जीवन खुशियों से भरा रहे  
+        और आपका साथ हर दिन और गहरा होता जाए।<br><br>
+
+        💖 Happy Anniversary Maa Papa 💖
+    </p>
+
+    <footer>
+        आप दोनों से बहुत प्यार ❤️
+    </footer>
+</div>
+
+<script>
+    function createHeart() {
+        const heart = document.createElement("div");
+        heart.classList.add("heart");
+        heart.innerHTML = "❤️";
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.fontSize = (Math.random() * 20 + 15) + "px";
+        document.body.appendChild(heart);
+
+        setTimeout(() => {
+            heart.remove();
+        }, 6000);
+    }
+
+    setInterval(createHeart, 300);
+</script>
+
+</body>
+</html>
+
+
+
